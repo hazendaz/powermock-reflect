@@ -47,6 +47,12 @@ public class ClassWithInternalState {
     private ClassWithPrivateMethods classWithPrivateMethods;
 
     /**
+     * Instantiates a new class with internal state.
+     */
+    public ClassWithInternalState() {
+    }
+
+    /**
      * Gets the final string.
      *
      * @return the final string

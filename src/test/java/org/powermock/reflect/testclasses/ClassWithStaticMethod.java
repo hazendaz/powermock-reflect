@@ -12,6 +12,12 @@ import java.util.Arrays;
 public class ClassWithStaticMethod {
 
     /**
+     * Instantiates a new class with static method.
+     */
+    public ClassWithStaticMethod() {
+    }
+
+    /**
      * A static method.
      *
      * @param something

@@ -13,4 +13,10 @@ public class ClassWithChildThatHasInternalState extends ClassWithInternalState {
     /** The another internal state. */
     private int anotherInternalState = 42;
 
+    /**
+     * Instantiates a new class with child that has internal state.
+     */
+    public ClassWithChildThatHasInternalState() {
+    }
+
 }

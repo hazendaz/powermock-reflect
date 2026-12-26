@@ -13,6 +13,12 @@ import org.powermock.reflect.exceptions.FieldNotFoundException;
  */
 public class AllFieldsMatcherStrategy extends FieldMatcherStrategy {
 
+    /**
+     * Instantiates a new all fields matcher strategy.
+     */
+    public AllFieldsMatcherStrategy() {
+    }
+
     @Override
     public boolean matches(Field field) {
         return true;

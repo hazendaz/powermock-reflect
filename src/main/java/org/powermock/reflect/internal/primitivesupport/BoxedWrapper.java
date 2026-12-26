@@ -15,6 +15,12 @@ public class BoxedWrapper {
     /** The boxed wrapper. */
     private static final Map<Class<?>, Class<?>> boxedWrapper = new HashMap<>();
 
+    /**
+     * Instantiates a new boxed wrapper.
+     */
+    public BoxedWrapper() {
+    }
+
     static {
         boxedWrapper.put(int.class, Integer.class);
         boxedWrapper.put(long.class, Long.class);

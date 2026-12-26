@@ -9,6 +9,12 @@ package org.powermock.reflect.testclasses;
  */
 public class ClassWithOverriddenMethod extends ClassWithStandardMethod {
 
+    /**
+     * Instantiates a new class with overridden method.
+     */
+    public ClassWithOverriddenMethod() {
+    }
+
     @Override
     public boolean myMethod(double value) {
         return true;

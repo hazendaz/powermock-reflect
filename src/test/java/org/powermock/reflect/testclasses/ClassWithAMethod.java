@@ -12,6 +12,12 @@ import java.sql.Connection;
 public class ClassWithAMethod {
 
     /**
+     * Instantiates a new class with a method.
+     */
+    public ClassWithAMethod() {
+    }
+
+    /**
      * Connect.
      *
      * @param connection

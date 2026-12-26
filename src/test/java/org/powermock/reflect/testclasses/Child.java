@@ -9,4 +9,10 @@ package org.powermock.reflect.testclasses;
  */
 public class Child extends Parent {
 
+    /**
+     * Instantiates a new child.
+     */
+    public Child() {
+    }
+
 }

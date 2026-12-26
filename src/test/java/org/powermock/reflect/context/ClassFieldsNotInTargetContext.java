@@ -19,6 +19,12 @@ public class ClassFieldsNotInTargetContext {
     private static Map<?, ?> map = new HashMap<Object, Object>();
 
     /**
+     * Instantiates a new class fields not in target context.
+     */
+    public ClassFieldsNotInTargetContext() {
+    }
+
+    /**
      * Gets the long.
      *
      * @return the long

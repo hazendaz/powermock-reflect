@@ -69,6 +69,12 @@ public class WhiteboxImpl {
     };
 
     /**
+     * Instantiates a new whitebox impl.
+     */
+    public WhiteboxImpl() {
+    }
+
+    /**
      * Convenience method to get a method from a class type without having to catch the checked exceptions otherwise
      * required. These exceptions are wrapped as runtime exceptions. The method will first try to look for a declared
      * method in the same class. If the method is not declared in this class it will look for the method in the super
@@ -2742,6 +2748,8 @@ public class WhiteboxImpl {
      *
      * @return the unsafe
      *
+     * @throws ReflectiveOperationException
+     *             the reflective operation exception
      * @throws IllegalArgumentException
      *             the illegal argument exception
      * @throws IllegalAccessException

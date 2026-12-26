@@ -13,6 +13,12 @@ public class MyIntContext {
     private int simpleIntState = 42;
 
     /**
+     * Instantiates a new my int context.
+     */
+    public MyIntContext() {
+    }
+
+    /**
      * Gets the simple int state.
      *
      * @return the simple int state

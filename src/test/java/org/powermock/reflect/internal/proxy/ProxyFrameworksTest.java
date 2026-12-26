@@ -30,6 +30,12 @@ class ProxyFrameworksTest {
     private ProxyFrameworks proxyFrameworks;
 
     /**
+     * Instantiates a new proxy frameworks test.
+     */
+    ProxyFrameworksTest() {
+    }
+
+    /**
      * Set up.
      */
     @BeforeEach

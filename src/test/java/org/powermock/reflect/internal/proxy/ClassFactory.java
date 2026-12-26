@@ -14,6 +14,12 @@ import net.bytebuddy.jar.asm.Opcodes;
 class ClassFactory implements Opcodes {
 
     /**
+     * Instantiates a new class factory.
+     */
+    ClassFactory() {
+    }
+
+    /**
      * Create.
      *
      * @param className

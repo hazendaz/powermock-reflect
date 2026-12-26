@@ -35,12 +35,24 @@ class WhiteBoxGetFieldTest {
         /** The field a. */
         @SuppressWarnings("unused")
         private String fieldA;
+
+        /**
+         * Instantiates a new grand parent class.
+         */
+        GrandParentClass() {
+        }
     }
 
     /**
      * The Class ParentClass.
      */
     static class ParentClass extends GrandParentClass {
+
+        /**
+         * Instantiates a new parent class.
+         */
+        ParentClass() {
+        }
     }
 
     /**
@@ -50,6 +62,18 @@ class WhiteBoxGetFieldTest {
         /** The field b. */
         @SuppressWarnings("unused")
         private String fieldB;
+
+        /**
+         * Instantiates a new class under test.
+         */
+        ClassUnderTest() {
+        }
+    }
+
+    /**
+     * Instantiates a new white box get field test.
+     */
+    WhiteBoxGetFieldTest() {
     }
 
     /**

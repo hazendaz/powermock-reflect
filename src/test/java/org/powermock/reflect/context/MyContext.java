@@ -18,6 +18,12 @@ public class MyContext {
     private static long myLongState = 21L;
 
     /**
+     * Instantiates a new my context.
+     */
+    public MyContext() {
+    }
+
+    /**
      * Gets the my long state.
      *
      * @return the my long state

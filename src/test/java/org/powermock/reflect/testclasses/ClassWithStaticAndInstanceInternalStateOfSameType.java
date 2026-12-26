@@ -16,6 +16,12 @@ public class ClassWithStaticAndInstanceInternalStateOfSameType {
     private static String staticStringState = "Static String state";
 
     /**
+     * Instantiates a new class with static and instance internal state of same type.
+     */
+    public ClassWithStaticAndInstanceInternalStateOfSameType() {
+    }
+
+    /**
      * Gets the static string state.
      *
      * @return the static string state

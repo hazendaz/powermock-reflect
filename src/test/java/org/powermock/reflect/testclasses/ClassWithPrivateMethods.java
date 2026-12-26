@@ -11,6 +11,12 @@ package org.powermock.reflect.testclasses;
 public class ClassWithPrivateMethods {
 
     /**
+     * Instantiates a new class with private methods.
+     */
+    public ClassWithPrivateMethods() {
+    }
+
+    /**
      * Primitive method.
      *
      * @param value

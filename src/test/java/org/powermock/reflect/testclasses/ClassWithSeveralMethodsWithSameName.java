@@ -10,6 +10,12 @@ package org.powermock.reflect.testclasses;
 public class ClassWithSeveralMethodsWithSameName {
 
     /**
+     * Instantiates a new class with several methods with same name.
+     */
+    public ClassWithSeveralMethodsWithSameName() {
+    }
+
+    /**
      * Get double.
      *
      * @param value

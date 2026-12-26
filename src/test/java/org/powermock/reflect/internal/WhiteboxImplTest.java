@@ -22,6 +22,12 @@ import org.powermock.reflect.testclasses.ClassWithStandardMethod;
 class WhiteboxImplTest {
 
     /**
+     * Instantiates a new whitebox impl test.
+     */
+    WhiteboxImplTest() {
+    }
+
+    /**
      * Asserts that a previous bug was fixed.
      *
      * @throws Exception

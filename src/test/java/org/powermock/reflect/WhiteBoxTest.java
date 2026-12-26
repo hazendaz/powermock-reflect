@@ -68,6 +68,12 @@ import org.powermock.reflect.testclasses.ClassWithVarArgsConstructor2;
 class WhiteBoxTest {
 
     /**
+     * Instantiates a new white box test.
+     */
+    WhiteBoxTest() {
+    }
+
+    /**
      * Test find method class containing method with no parameters.
      *
      * @throws Exception
@@ -1118,6 +1124,7 @@ class WhiteBoxTest {
     void getInternalStateSupportsObjectArrayWhenSUTContainsSerializable() {
         ClassWithSerializableState tested = new ClassWithSerializableState();
         tested.setSerializable(new Serializable() {
+            /** The serial version uid. */
             private static final long serialVersionUID = -1850246005852779087L;
         });
         tested.setObjectArray(new Object[0]);

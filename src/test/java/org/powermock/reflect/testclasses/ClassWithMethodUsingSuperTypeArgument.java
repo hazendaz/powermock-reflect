@@ -9,6 +9,12 @@ package org.powermock.reflect.testclasses;
  */
 public class ClassWithMethodUsingSuperTypeArgument {
     /**
+     * Instantiates a new class with method using super type argument.
+     */
+    public ClassWithMethodUsingSuperTypeArgument() {
+    }
+
+    /**
      * Method having a super type argument.
      *
      * @param arg

@@ -15,6 +15,12 @@ public class ClassWithSimpleStateOfSameType {
     private String someOtherStringState = "-1";
 
     /**
+     * Instantiates a new class with simple state of same type.
+     */
+    public ClassWithSimpleStateOfSameType() {
+    }
+
+    /**
      * Gets the some string state.
      *
      * @return the some string state

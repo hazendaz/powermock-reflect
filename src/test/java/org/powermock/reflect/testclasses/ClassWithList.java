@@ -16,4 +16,10 @@ public class ClassWithList {
     @SuppressWarnings("unused")
     private List<String> list = new ArrayList<String>();
 
+    /**
+     * Instantiates a new class with list.
+     */
+    public ClassWithList() {
+    }
+
 }

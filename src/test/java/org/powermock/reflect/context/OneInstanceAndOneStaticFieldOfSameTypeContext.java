@@ -16,6 +16,12 @@ public class OneInstanceAndOneStaticFieldOfSameTypeContext {
     private static String myStaticStringState = "21L";
 
     /**
+     * Instantiates a new one instance and one static field of same type context.
+     */
+    public OneInstanceAndOneStaticFieldOfSameTypeContext() {
+    }
+
+    /**
      * Gets the my string state.
      *
      * @return the my string state

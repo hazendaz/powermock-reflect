@@ -99,6 +99,12 @@ public class ComparatorFactory {
      */
     private static class ParametersComparator implements Comparator<Class[]> {
 
+        /**
+         * Instantiates a new parameters comparator.
+         */
+        private ParametersComparator() {
+        }
+
         @Override
         public int compare(Class[] params1, Class[] params2) {
             final int size = params1.length;

@@ -10,6 +10,12 @@ package org.powermock.reflect.testclasses;
 public class ClassWithOverloadedMethods {
 
     /**
+     * Instantiates a new class with overloaded methods.
+     */
+    public ClassWithOverloadedMethods() {
+    }
+
+    /**
      * Overloaded.
      *
      * @param value

@@ -16,6 +16,12 @@ public class ProxyFrameworks {
     private static final UnproxiedTypeFactory UNPROXIED_TYPE_FACTORY = new UnproxiedTypeFactory();
 
     /**
+     * Instantiates a new proxy frameworks.
+     */
+    public ProxyFrameworks() {
+    }
+
+    /**
      * Get unproxied type.
      *
      * @param type

@@ -19,6 +19,12 @@ public class InstanceFieldsNotInTargetContext {
     private Map<?, ?> map = new HashMap<Object, Object>();
 
     /**
+     * Instantiates a new instance fields not in target context.
+     */
+    public InstanceFieldsNotInTargetContext() {
+    }
+
+    /**
      * Gets the string.
      *
      * @return the string

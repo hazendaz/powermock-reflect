@@ -10,6 +10,12 @@ package org.powermock.reflect.testclasses;
 public class ClassWithMethodUsingBothPrimitiveTypeAndWrappedTypeArguments {
 
     /**
+     * Instantiates a new class with method using both primitive type and wrapped type arguments.
+     */
+    public ClassWithMethodUsingBothPrimitiveTypeAndWrappedTypeArguments() {
+    }
+
+    /**
      * Method having both primitive type and wrapped type arguments.
      *
      * @param arg0

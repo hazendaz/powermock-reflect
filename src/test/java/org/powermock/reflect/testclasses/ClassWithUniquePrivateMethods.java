@@ -11,6 +11,12 @@ package org.powermock.reflect.testclasses;
 public class ClassWithUniquePrivateMethods {
 
     /**
+     * Instantiates a new class with unique private methods.
+     */
+    public ClassWithUniquePrivateMethods() {
+    }
+
+    /**
      * Primitive method with only one argument.
      *
      * @param value

@@ -15,6 +15,12 @@ public class PrimitiveWrapper {
     /** The primitive wrapper. */
     private static final Map<Class<?>, Class<?>> primitiveWrapper = new HashMap<>();
 
+    /**
+     * Instantiates a new primitive wrapper.
+     */
+    public PrimitiveWrapper() {
+    }
+
     static {
         primitiveWrapper.put(Integer.class, int.class);
         primitiveWrapper.put(Long.class, long.class);

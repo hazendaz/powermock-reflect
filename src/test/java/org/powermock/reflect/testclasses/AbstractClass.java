@@ -9,4 +9,10 @@ package org.powermock.reflect.testclasses;
  */
 public abstract class AbstractClass {
 
+    /**
+     * Instantiates a new abstract class.
+     */
+    public AbstractClass() {
+    }
+
 }

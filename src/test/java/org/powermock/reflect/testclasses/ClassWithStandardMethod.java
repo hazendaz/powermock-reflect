@@ -10,6 +10,12 @@ package org.powermock.reflect.testclasses;
 public class ClassWithStandardMethod {
 
     /**
+     * Instantiates a new class with standard method.
+     */
+    public ClassWithStandardMethod() {
+    }
+
+    /**
      * My method.
      *
      * @param value

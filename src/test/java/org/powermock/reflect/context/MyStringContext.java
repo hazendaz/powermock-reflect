@@ -12,6 +12,12 @@ public class MyStringContext {
     private String myStringState = "string";
 
     /**
+     * Instantiates a new my string context.
+     */
+    public MyStringContext() {
+    }
+
+    /**
      * Gets the my string state.
      *
      * @return the my string state

@@ -10,6 +10,12 @@ package org.powermock.reflect.internal;
 public class TypeUtils {
 
     /**
+     * Instantiates a new type utils.
+     */
+    public TypeUtils() {
+    }
+
+    /**
      * Get the default value for a type.
      *
      * @param type

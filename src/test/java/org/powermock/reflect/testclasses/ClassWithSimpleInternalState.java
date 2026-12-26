@@ -19,6 +19,12 @@ public class ClassWithSimpleInternalState {
     private static long someStaticLongState = -1L;
 
     /**
+     * Instantiates a new class with simple internal state.
+     */
+    public ClassWithSimpleInternalState() {
+    }
+
+    /**
      * Gets the long.
      *
      * @return the long

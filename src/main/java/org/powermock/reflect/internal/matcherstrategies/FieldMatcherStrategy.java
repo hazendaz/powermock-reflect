@@ -14,6 +14,12 @@ import org.powermock.reflect.exceptions.FieldNotFoundException;
 public abstract class FieldMatcherStrategy {
 
     /**
+     * Instantiates a new field matcher strategy.
+     */
+    public FieldMatcherStrategy() {
+    }
+
+    /**
      * A field matcher that checks if a field matches a given criteria.
      *
      * @param field

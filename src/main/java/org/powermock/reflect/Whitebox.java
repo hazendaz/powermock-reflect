@@ -23,6 +23,12 @@ import org.powermock.reflect.matching.FieldMatchingStrategy;
 public class Whitebox {
 
     /**
+     * Instantiates a new whitebox.
+     */
+    public Whitebox() {
+    }
+
+    /**
      * Convenience method to get a field from a class type.
      * <p>
      * The method will first try to look for a declared field in the same class. If the field is not declared in this
@@ -298,8 +304,6 @@ public class Whitebox {
      * declared. This might be useful when you have mocked the instance you are trying to access. Use this method to
      * avoid casting.
      *
-     * @deprecated Use {@link #getInternalState(Object, String, Class)} instead.
-     *
      * @param <T>
      *            the expected type of the field
      * @param object
@@ -312,6 +316,8 @@ public class Whitebox {
      *            the expected type of the field
      *
      * @return the t
+     *
+     * @deprecated Use {@link #getInternalState(Object, String, Class)} instead.
      */
     @Deprecated
     public static <T> T getInternalState(Object object, String fieldName, Class<?> where, Class<T> type) {

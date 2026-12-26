@@ -19,6 +19,12 @@ public class ClassWithSerializableState {
     private Object[] objectArray;
 
     /**
+     * Instantiates a new class with serializable state.
+     */
+    public ClassWithSerializableState() {
+    }
+
+    /**
      * Sets the serializable.
      *
      * @param serializable

@@ -16,6 +16,12 @@ class UnproxiedTypeFactory {
     private static final String[] RESTRICTED_INTERFACES = { "cglib.proxy.Factory" };
 
     /**
+     * Instantiates a new unproxied type factory.
+     */
+    UnproxiedTypeFactory() {
+    }
+
+    /**
      * Create from interfaces.
      *
      * @param interfaces
